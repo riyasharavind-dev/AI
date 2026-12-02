@@ -1,0 +1,256 @@
+html.island-mode,
+html.island-mode body,
+html.island-mode #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+  font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.island-viewport {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 8px;
+  box-sizing: border-box;
+  background: transparent;
+}
+
+.island-pill {
+  width: 180px;
+  max-width: calc(100% - 24px);
+  min-height: 48px;
+  padding: 0 12px 0 10px;
+  box-sizing: border-box;
+  border-radius: 9999px;
+  background: #101010;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  cursor: default;
+  transition:
+    width 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-radius 180ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 180ms ease;
+}
+
+.island-pill--draggable {
+  cursor: grab;
+}
+
+.island-pill--draggable:active {
+  cursor: grabbing;
+}
+
+.island-pill--waveform {
+  border-color: rgba(96, 165, 250, 0.35);
+}
+
+.island-pill--expanded-panel {
+  width: 376px;
+  border-radius: 20px;
+  padding: 8px 12px 12px;
+  justify-content: flex-start;
+  gap: 8px;
+}
+
+.island-top-row {
+  height: 32px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.island-mic-btn {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: 9999px;
+  border: none;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: transparent;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease,
+    transform 120ms ease;
+}
+
+.island-mic-btn:active {
+  transform: scale(0.92);
+}
+
+.island-mic-btn--active,
+.island-mic-btn--initializing {
+  color: #60a5fa;
+  background: rgba(96, 165, 250, 0.14);
+}
+
+.island-mic-btn--active:hover {
+  background: rgba(96, 165, 250, 0.24);
+}
+
+.island-mic-btn--muted {
+  color: #9ca3af;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.island-mic-btn--muted:hover {
+  color: #d1d5db;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.island-mic-btn--error {
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.16);
+}
+
+.island-mic-btn--error:hover {
+  background: rgba(248, 113, 113, 0.26);
+}
+
+.island-waveform {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5px;
+  width: 26px;
+  flex-shrink: 0;
+  opacity: 1;
+}
+
+.island-waveform-bar {
+  width: 2.5px;
+  min-height: 4px;
+  border-radius: 9999px;
+  background: #60a5fa;
+  transition: height 75ms ease-out;
+}
+
+.island-prompt-input {
+  flex: 1;
+  min-width: 0;
+  height: 28px;
+  border: none;
+  background: transparent;
+  color: #f3f4f6;
+  font-size: 12.5px;
+  outline: none;
+  padding: 0 2px;
+}
+
+.island-prompt-input::placeholder {
+  color: #6b7280;
+}
+
+.island-close-btn {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  border-radius: 9999px;
+  border: none;
+  background: rgba(255, 255, 255, 0.08);
+  color: #9ca3af;
+  font-size: 15px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.island-close-btn:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #f9fafb;
+}
+
+.island-response-area {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 156px;
+  overflow-y: auto;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.island-submitted-prompt {
+  font-size: 11.5px;
+  color: #93c5fd;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.island-thinking {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.island-error-text {
+  font-size: 12px;
+  color: #f87171;
+  line-height: 1.4;
+}
+
+.island-response-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.island-response-text {
+  font-size: 12.5px;
+  color: #e5e7eb;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.island-response-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.island-response-meta {
+  font-size: 10px;
+  color: #6b7280;
+}
+
+.island-stop-speech-btn {
+  border: 1px solid rgba(96, 165, 250, 0.35);
+  background: rgba(96, 165, 250, 0.14);
+  color: #93c5fd;
+  font-size: 10px;
+  padding: 2px 7px;
+  border-radius: 9999px;
+  cursor: pointer;
+}
+
+.island-stop-speech-btn:hover {
+  background: rgba(96, 165, 250, 0.25);
+}
+
+.island-speech-note {
+  font-size: 10.5px;
+  color: #fbbf24;
+  line-height: 1.35;
+}

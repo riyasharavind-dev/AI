@@ -1,0 +1,341 @@
+.connector-page {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.connector-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 12px;
+}
+
+.connector-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #f9fafb;
+}
+
+.connector-subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.connector-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+
+.connector-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.connector-card-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #f3f4f6;
+}
+
+.connector-card-desc {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #9ca3af;
+  line-height: 1.45;
+}
+
+.connector-status-badge {
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 9px;
+  border-radius: 9999px;
+}
+
+.connector-status-badge--connected {
+  background: rgba(34, 197, 94, 0.14);
+  color: #86efac;
+  border: 1px solid rgba(34, 197, 94, 0.28);
+}
+
+.connector-status-badge--disconnected {
+  background: rgba(156, 163, 175, 0.12);
+  color: #9ca3af;
+  border: 1px solid rgba(156, 163, 175, 0.22);
+}
+
+.connector-key-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.connector-key-input {
+  flex: 1;
+  height: 36px;
+  padding: 0 11px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(15, 17, 23, 0.85);
+  color: #f3f4f6;
+  font-size: 13px;
+  outline: none;
+}
+
+.connector-key-input:focus {
+  border-color: #60a5fa;
+}
+
+.connector-primary-btn,
+.connector-secondary-btn {
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 140ms ease, opacity 140ms ease;
+}
+
+.connector-primary-btn {
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.connector-primary-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.connector-secondary-btn {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  color: #e5e7eb;
+}
+
+.connector-secondary-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.connector-primary-btn:disabled,
+.connector-secondary-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.connector-feedback {
+  margin: 10px 0 0;
+  font-size: 12px;
+}
+
+.connector-feedback--error {
+  color: #f87171;
+}
+
+.connector-feedback--notice {
+  color: #86efac;
+}
+
+.connector-model-search {
+  width: 100%;
+  box-sizing: border-box;
+  height: 32px;
+  margin-bottom: 10px;
+  padding: 0 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(15, 17, 23, 0.85);
+  color: #f3f4f6;
+  font-size: 12px;
+  outline: none;
+}
+
+.connector-model-search:focus {
+  border-color: #60a5fa;
+}
+
+.connector-models-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 260px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.connector-model-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(15, 17, 23, 0.55);
+}
+
+.connector-model-row--enabled {
+  border-color: rgba(59, 130, 246, 0.35);
+  background: rgba(37, 99, 235, 0.08);
+}
+
+.connector-model-row--disabled {
+  opacity: 0.78;
+}
+
+.connector-model-row--ineligible {
+  opacity: 0.52;
+}
+
+.connector-model-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.connector-model-status {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 9999px;
+}
+
+.connector-model-status--enabled {
+  background: rgba(34, 197, 94, 0.14);
+  color: #86efac;
+  border: 1px solid rgba(34, 197, 94, 0.28);
+}
+
+.connector-model-status--disabled {
+  background: rgba(156, 163, 175, 0.1);
+  color: #9ca3af;
+  border: 1px solid rgba(156, 163, 175, 0.2);
+}
+
+.connector-model-status--unavailable {
+  background: rgba(248, 113, 113, 0.12);
+  color: #fca5a5;
+  border: 1px solid rgba(248, 113, 113, 0.22);
+}
+
+.connector-model-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.connector-model-name-line {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.connector-model-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: #f3f4f6;
+}
+
+.connector-model-id {
+  font-size: 11px;
+  color: #9ca3af;
+  font-family: Consolas, monospace;
+}
+
+.connector-model-desc {
+  margin: 0;
+  font-size: 11.5px;
+  color: #9ca3af;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.connector-model-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.connector-method-tag,
+.connector-limit-tag,
+.connector-ineligible-tag {
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.connector-method-tag {
+  background: rgba(96, 165, 250, 0.12);
+  color: #93c5fd;
+}
+
+.connector-limit-tag {
+  background: rgba(255, 255, 255, 0.06);
+  color: #d1d5db;
+}
+
+.connector-ineligible-tag {
+  background: rgba(248, 113, 113, 0.14);
+  color: #fca5a5;
+}
+
+.connector-switch {
+  position: relative;
+  display: inline-block;
+  width: 36px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.connector-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.connector-switch-slider {
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.16);
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.connector-switch-slider::before {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  left: 3px;
+  top: 3px;
+  border-radius: 50%;
+  background: #ffffff;
+  transition: transform 150ms ease;
+}
+
+.connector-switch input:checked + .connector-switch-slider {
+  background: #2563eb;
+}
+
+.connector-switch input:checked + .connector-switch-slider::before {
+  transform: translateX(16px);
+}
+
+.connector-switch input:disabled + .connector-switch-slider {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

@@ -1,0 +1,254 @@
+.speech-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.speech-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 12px;
+}
+
+.speech-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #f9fafb;
+}
+
+.speech-subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.speech-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+
+.speech-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.speech-card-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #f3f4f6;
+}
+
+.speech-card-desc {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #9ca3af;
+  line-height: 1.45;
+}
+
+.speech-status-badge {
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 9px;
+  border-radius: 9999px;
+}
+
+.speech-status-badge--ready {
+  background: rgba(34, 197, 94, 0.14);
+  color: #86efac;
+  border: 1px solid rgba(34, 197, 94, 0.28);
+}
+
+.speech-status-badge--speaking {
+  background: rgba(96, 165, 250, 0.16);
+  color: #93c5fd;
+  border: 1px solid rgba(96, 165, 250, 0.35);
+}
+
+.speech-status-badge--unavailable {
+  background: rgba(248, 113, 113, 0.14);
+  color: #fca5a5;
+  border: 1px solid rgba(248, 113, 113, 0.28);
+}
+
+.speech-feedback {
+  margin: 4px 0 0;
+  font-size: 12px;
+}
+
+.speech-feedback--error {
+  color: #f87171;
+}
+
+.speech-feedback--warn {
+  color: #fbbf24;
+}
+
+.speech-empty-message {
+  margin: 0;
+  font-size: 12.5px;
+  color: #9ca3af;
+  line-height: 1.5;
+}
+
+.speech-voice-search,
+.speech-test-input {
+  width: 100%;
+  box-sizing: border-box;
+  height: 34px;
+  padding: 0 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(15, 17, 23, 0.85);
+  color: #f3f4f6;
+  font-size: 12.5px;
+  outline: none;
+}
+
+.speech-voice-search {
+  margin-bottom: 10px;
+}
+
+.speech-voice-search:focus,
+.speech-test-input:focus {
+  border-color: #60a5fa;
+}
+
+.speech-voices-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 190px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.speech-voice-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(15, 17, 23, 0.55);
+  color: #e5e7eb;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background-color 140ms ease,
+    border-color 140ms ease;
+}
+
+.speech-voice-row:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.speech-voice-row--selected {
+  background: rgba(37, 99, 235, 0.12);
+  border-color: #60a5fa;
+}
+
+.speech-voice-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.speech-voice-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: #f3f4f6;
+}
+
+.speech-voice-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.speech-voice-lang,
+.speech-voice-tag {
+  font-size: 10.5px;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.speech-voice-lang {
+  background: rgba(96, 165, 250, 0.14);
+  color: #93c5fd;
+  font-family: Consolas, monospace;
+}
+
+.speech-voice-tag {
+  background: rgba(255, 255, 255, 0.07);
+  color: #d1d5db;
+}
+
+.speech-voice-indicator {
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 500;
+  color: #9ca3af;
+}
+
+.speech-voice-indicator--selected {
+  color: #93c5fd;
+}
+
+.speech-test-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.speech-test-input {
+  flex: 1;
+}
+
+.speech-primary-btn,
+.speech-secondary-btn {
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 140ms ease, opacity 140ms ease;
+}
+
+.speech-primary-btn {
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.speech-primary-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.speech-secondary-btn {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  color: #e5e7eb;
+}
+
+.speech-secondary-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.speech-primary-btn:disabled,
+.speech-secondary-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
